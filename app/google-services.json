@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "589765432514",
+    "project_id": "raktavahini-ace69",
+    "storage_bucket": "raktavahini-ace69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589765432514:android:0a9ef39a689c237aa4d75b",
+        "android_client_info": {
+          "package_name": "com.raktavahini.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA94Vzfyz1U7fgr1EzQpwtrma7W9qXOIGM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
