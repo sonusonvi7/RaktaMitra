@@ -44,6 +44,27 @@
 
 <br/>
 
+---
+
+## 📲 Download & Test RaktaMitra
+
+[
+
+![Download APK](https://img.shields.io/badge/⬇️_Download-APK_Now-red?style=for-the-badge&logo=android&logoColor=white)
+
+](https://drive.google.com/drive/folders/1vsf6zeM2skmZAElziidP-olgzoZMndll?usp=sharing)
+
+> ⚠️ Enable **"Install from Unknown Sources"** on your Android phone before installing
+
+### 🧪 Test Credentials for Demo
+
+| 📱 Phone Number | 🔑 OTP Code |
+|:---:|:---:|
+| +91 98765 43210 | 123456 |
+| +91 99999 99999 | 123456 |
+
+> These are Firebase test numbers — no real SMS will be sent
+
 </div>
 
 ---
@@ -103,7 +124,7 @@
 fun isEligible(): Boolean {
     if (lastDonationDate == 0L) return true
     val daysSince = (System.currentTimeMillis() - lastDonationDate)
-                    / (1000L * 60 * 60 * 24)
+    / (1000L * 60 * 60 * 24)
     return daysSince >= 90
 }
 ```
