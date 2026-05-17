@@ -1,45 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Primary Theme -->
+    <!-- Primary -->
     <color name="colorPrimary">#CC0000</color>
     <color name="colorPrimaryDark">#8B0000</color>
-    <color name="colorAccent">#CC0000</color>
+    <color name="colorAccent">#FF5252</color>
 
     <!-- All original app colors -->
     <color name="blood_red">#CC0000</color>
-    <color name="background_grey">#FFFFFF</color>
-    <color name="dark_grey">#F5F5F5</color>
-    <color name="medium_grey">#EEEEEE</color>
-    <color name="light_grey">#E0E0E0</color>
-    <color name="divider_grey">#CCCCCC</color>
+    <color name="background_grey">#121212</color>
+    <color name="dark_grey">#1E1E1E</color>
+    <color name="medium_grey">#2C2C2C</color>
+    <color name="light_grey">#3C3C3C</color>
+    <color name="divider_grey">#444444</color>
     <color name="eligible_green">#4CAF50</color>
-    <color name="dark_text">#1A1A1A</color>
-    <color name="hint_text">#888888</color>
+    <color name="dark_text">#FFFFFF</color>
+    <color name="hint_text">#AAAAAA</color>
     <color name="error_red">#FF5252</color>
     <color name="warning_orange">#FF9800</color>
-    <color name="inactive_grey">#AAAAAA</color>
-    <color name="ineligible_grey">#AAAAAA</color>
-    <color name="card_stroke">#DDDDDD</color>
+    <color name="inactive_grey">#666666</color>
+    <color name="ineligible_grey">#666666</color>
+    <color name="card_stroke">#CC0000</color>
     <color name="ripple_red">#33CC0000</color>
 
-    <!-- Red Gradient -->
+    <!-- Red -->
     <color name="red_dark">#8B0000</color>
     <color name="red_bright">#CC0000</color>
-    <color name="red_light">#FF3333</color>
+    <color name="red_light">#FF5252</color>
 
-    <!-- Gold for Headings -->
-    <color name="gold">#B8860B</color>
-    <color name="gold_dark">#8B6914</color>
+    <!-- Gold -->
+    <color name="gold">#FFD700</color>
+    <color name="gold_dark">#FFC200</color>
 
-    <!-- Text Colors -->
+    <!-- Text -->
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
-    <color name="text_primary">#1A1A1A</color>
-    <color name="text_secondary">#B8860B</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#FFD700</color>
 
     <!-- Backgrounds -->
-    <color name="background_dark">#FFFFFF</color>
-    <color name="card_background">#FFFFFF</color>
-    <color name="surface">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="surface">#1E1E1E</color>
     <color name="ic_launcher_background">#CC0000</color>
 </resources>

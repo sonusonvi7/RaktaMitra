@@ -30,8 +30,13 @@ class RegisterDonorActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         // Spinner setup
-        val adapter = ArrayAdapter(this, android.R.layout.simple_spinner_item, bloodGroups)
-        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
+        val adapter = ArrayAdapter(
+            this,
+            android.R.layout.simple_spinner_item,
+            bloodGroups
+        ).also { adapter ->
+            adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
+        }
         binding.spinnerBloodGroup.adapter = adapter
 
         binding.btnSubmitRegistration.setOnClickListener {

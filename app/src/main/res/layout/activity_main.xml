@@ -72,7 +72,7 @@
             android:layout_height="56dp"
             android:text="👤  My Donor Profile"
             android:textSize="16sp"
-            android:textColor="@color/medium_grey"
+            android:textColor="@color/white"
             android:backgroundTint="@color/background_grey"
             android:layout_marginBottom="8dp" />
 
@@ -82,7 +82,7 @@
             android:layout_height="56dp"
             android:text="📋  My Donation Log"
             android:textSize="16sp"
-            android:textColor="@color/medium_grey"
+            android:textColor="@color/white"
             android:backgroundTint="@color/background_grey" />
         <Button
             android:id="@+id/btnLogout"
